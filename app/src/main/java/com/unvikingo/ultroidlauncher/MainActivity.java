@@ -25,7 +25,7 @@ public class MainActivity extends Activity {
         titulo.setGravity(17);
 
         Button iniciar = new Button(this);
-        iniciar.setText("INICIAR ULTROID");
+        iniciar.setText("INICIAR ULTROID"); 
 
         iniciar.setOnClickListener(v -> {
             Intent intent = getPackageManager()
