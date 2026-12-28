@@ -28,8 +28,11 @@ public class MainActivity extends Activity {
         iniciar.setText("INICIAR ULTROID"); 
 
         iniciar.setOnClickListener(v -> {
-            Intent intent = getPackageManager()
-                .getLaunchIntentForPackage("com.termux");
+                 Intent intent = new Intent();
+intent.setClassName(
+    "com.termux",
+    "com.termux.app.TermuxActivity"
+);
 
             if (intent != null) {
                 startActivity(intent);
